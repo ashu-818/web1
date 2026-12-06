@@ -7,7 +7,7 @@ import { motion } from "framer-motion";
 import { useGSAP } from "@gsap/react";
 import gsap from "gsap";
 import { ScrollTrigger } from "gsap/ScrollTrigger";
-import { Mail, Phone, Play, Camera, Link, Globe } from "lucide-react";
+import { Mail, Phone, Play, Camera, Link } from "lucide-react";
 import { siteConfig } from "@/lib/siteConfig";
 import { Section, SectionHeader } from "@/components/Section";
 import { Button } from "@/components/ui/Button";

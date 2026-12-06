@@ -3,7 +3,6 @@
 "use strict";
 
 import dynamic from "next/dynamic";
-import { useEffect, useState } from "react";
 
 // Three.js is browser-only; dynamic-import with SSR off.
 const HeroCanvas = dynamic(

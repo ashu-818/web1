@@ -178,8 +178,6 @@ export function HeroCanvas() {
   const mouse = useMouse();
   const [hovered, setHovered] = useState(false);
 
-  const aspect = size.width / size.height;
-
   return (
     <Canvas
       shadows

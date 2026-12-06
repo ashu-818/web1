@@ -4,18 +4,17 @@
 
 import { useState, useEffect, useCallback } from "react";
 import Link from "next/link";
-import { Menu, X, Play, ArrowRight } from "lucide-react";
+import { Menu, X, ArrowRight } from "lucide-react";
 import { Button } from "@/components/ui/Button";
 import { siteConfig, NavLink } from "@/lib/siteConfig";
 
-const scrollTo = (id: string) => {
-  const el = document.getElementById(id);
-  if (el) el.scrollIntoView({ behavior: "smooth" });
-};
-
 export function Navbar() {
   const [open, setOpen] = useState(false);
-  const [scrolled, setScrolled] = useState(false);
+  // Prevent hydration mismatch: initialize scrolled based on actual window state
+  const [scrolled, setScrolled] = useState(() => {
+    if (typeof window !== "undefined") return window.scrollY > 10;
+    return false;
+  });
 
   useEffect(() => {
     const onScroll = () => setScrolled(window.scrollY > 10);

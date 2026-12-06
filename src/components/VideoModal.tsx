@@ -4,7 +4,7 @@
 
 import { useEffect, useRef, useState } from "react";
 import { motion, AnimatePresence } from "framer-motion";
-import { X, Maximize2, Play } from "lucide-react";
+import { X, Play } from "lucide-react";
 import { VideoPlayer } from "./VideoPlayer";
 
 interface VideoModalProps {
