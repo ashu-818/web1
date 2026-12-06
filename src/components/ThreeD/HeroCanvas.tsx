@@ -3,7 +3,7 @@
 "use strict";
 
 import { useRef, useState } from "react";
-import { Canvas, useFrame, useThree } from "@react-three/fiber";
+import { Canvas, useFrame } from "@react-three/fiber";
 import { useMemo } from "react";
 import * as THREE from "three";
 import { OrbitControls, Stars } from "@react-three/drei";
@@ -174,7 +174,6 @@ function Particles({ count = 220 }: any) {
 }
 
 export function HeroCanvas() {
-  const { size } = useThree();
   const mouse = useMouse();
   const [hovered, setHovered] = useState(false);
 
